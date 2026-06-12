@@ -1,0 +1,64 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.7/schema.json",
+    "version": "v1.7",
+    "name": "RiskNavigaotAI${{APP_NAME_SUFFIX}}",
+    "description": "Declarative agent created with Microsoft 365 Agents Toolkit",
+    "instructions": "$[file('instruction.txt')]",
+    "knowledgeSources": [
+        {
+            "type": "file",
+            "displayName": "Enterprise Risk Management Policy",
+            "uri": "data/Enterprise Risk Management Policy.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Risk Register",
+            "uri": "data/Risk Register.xlsx"
+        },
+        {
+            "type": "file",
+            "displayName": "Budget Variance Management Policy",
+            "uri": "data/Budget Variance Management Policy.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Project Delivery Governance Playbook",
+            "uri": "data/Project Delivery Governance Playbook.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Budget KPIs",
+            "uri": "data/Budget KPIs.csv"
+        },
+        {
+            "type": "file",
+            "displayName": "Project Issues",
+            "uri": "data/Project Issues.csv"
+        },
+        {
+            "type": "file",
+            "displayName": "Project Phoenix - Status Report - May",
+            "uri": "data/Project Phoenix - Status Report - May.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Project Phoenix - Steering Committee Notes - Week 1",
+            "uri": "data/Project Phoenix - Steering Committee Notes - Week 1.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Project Phoenix - Steering Committee Notes - Week 2",
+            "uri": "data/Project Phoenix - Steering Committee Notes - Week 2.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Vendor Escalation Procedure",
+            "uri": "data/Vendor Escalation Procedure.docx"
+        },
+        {
+            "type": "file",
+            "displayName": "Vendor Scorecards",
+            "uri": "data/Vendor Scorecards.csv"
+        }
+    ]
+}

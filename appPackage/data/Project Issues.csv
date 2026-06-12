@@ -1,0 +1,4 @@
+Title,ProjectName,SystemSource,Severity,Status,DueDate,AssignedTo,Description
+Test environment unavailable,Project Phoenix,Mock Jira,High,Open,2026-06-05,test.manager@contoso.com,SIT environment unavailable for three days due to expired certificate. This is impacting integration testing preparation.
+Legal review pending,Project Phoenix,Mock ServiceNow,Medium,Open,2026-06-10,legal.owner@contoso.com,Privacy and data handling review not yet approved. Approval is required before production release readiness.
+Test coverage below threshold,Project Phoenix,Mock Azure DevOps,High,Open,2026-06-12,qa.lead@contoso.com,"Current test coverage is 62%, below the 85% threshold required by the delivery governance playbook."

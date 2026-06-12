@@ -1,0 +1,3 @@
+VendorName,ProjectName,DeliveryRAG,SLACompliance,OpenActions,EscalationStatus,Notes
+Contoso Logistics,Project Phoenix,Red,82,4,Watchlist,Resource confirmation pending for cutover. API credential handover delayed. Transition support guide still in draft.
+Fabrikam Cloud Services,Project Phoenix,Amber,91,2,Monitor,Certificate renewal support is in progress. No executive escalation required yet.

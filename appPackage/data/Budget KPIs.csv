@@ -1,0 +1,3 @@
+ProjectName,Month,ApprovedBudget,ActualSpend,VariancePercent,ForecastRAG,Notes
+Project Phoenix,June 2026,100000,118000,18,Amber,Cloud environment consumption above forecast due to parallel test environments and after-hours workloads.
+Project Phoenix,May 2026,95000,105450,11,Amber,Early variance trend caused by repeated deployment cycles and non-production environment usage.
